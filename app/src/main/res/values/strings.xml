@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MediaPlayer App</string>
+    <string name="app_title">Reproductor de Audio</string>
+    <string name="btn_iniciar">INICIAR</string>
+    <string name="btn_pausar">PAUSAR</string>
+    <string name="btn_continuar">CONTINUAR</string>
+    <string name="music_icon">Icono de música</string>
+</resources>
